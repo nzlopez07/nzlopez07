@@ -26,7 +26,7 @@
 | **Homelab Zero Trust** | Nodo Debian 12 corriendo 24/7 sin puertos abiertos en el router | `Docker` `Cloudflare Tunnel` `Caddy` `Tailscale` |
 | **Kairós & Motor** | Grafo DAG de correlatividades UTN FRC y estudio con Obsidian, SQLite y MCP | `FastAPI` `React` `Dexie` `Obsidian` |
 | **ProyectoTrack** | App móvil Android Offline-First (patrón Outbox) para entrenamiento | `Capacitor` `React` `Flask` `SQLite` |
-| **[audacity-mcp](https://github.com/nzlopez07/audacity-mcp)** | Servidor MCP open-source para automatizar Audacity mediante LLMs | `Python` `MCP` |
+| **Music Visualizer** | Visualizador de audio WebGL (Butterchurn) con extracción dinámica de color Material You | `React` `TypeScript` `WebGL` `Vitest` |
 
 ### Enfoque & Homelab
 
